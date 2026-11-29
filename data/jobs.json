@@ -1769,6 +1769,58 @@
     "lastUpdated": "2026-11-09"
   },
   {
+    "id": "rrb-ntpc-graduate-application-status-3-548-rrb-ntpc-gra",
+    "slug": "rrb-ntpc-graduate-application-status-3-548-rrb-ntpc-gra-photo-signature-resizer",
+    "title": "RRB NTPC Graduate Application Status 2026: 3,548 पदों पर भर्ती के लिए RRB NTPC Graduate Application Status 2026 जारी कर दिया है। अपना एप्लीकेशन स्टेटस चेक करने की पूरी जानकारी यहाँ पढ़ें।",
+    "shortTitle": "RRB NTPC Graduate Application Statu",
+    "board": "State Recruitment Commission",
+    "vacancies": 3548,
+    "category": "railway",
+    "notificationDate": "2026-11-29",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://dshelpingforever.co.in/rrb-ntpc-graduate-application-status-2026.html",
+    "applyOnlineUrl": "https://dshelpingforever.co.in/rrb-ntpc-graduate-application-status-2026.html",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 320,
+      "heightPx": 412,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white background only",
+      "notes": "Passport size photo (35mm x 45mm), 30KB - 70KB JPEG. Frontal view showing full face with both ears visible. No caps or sunglasses."
+    },
+    "signature": {
+      "widthCm": 5,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on plain white paper",
+      "notes": "Sign in running handwriting with black ballpoint pen. Capital letter signatures will be rejected."
+    },
+    "rules": [
+      "White background is mandatory for Railway recruitment photograph.",
+      "Signature in BLOCK CAPITAL letters is strictly rejected by RRB AI screening.",
+      "Photo must be taken within last 6 months with clear facial visibility."
+    ],
+    "keywords": [
+      "rrb ntpc graduate application status 3 548 rrb ntpc gra photo signature resizer",
+      "rrb ntpc graduate application status 2026: 3,548 पदों पर भर्ती के लिए rrb ntpc graduate application status 2026 जारी कर दिया है। अपना एप्लीकेशन स्टेटस चेक करने की पूरी जानकारी यहाँ पढ़ें। photo size",
+      "rrb ntpc graduate application status 2026: 3,548 पदों पर भर्ती के लिए rrb ntpc graduate application status 2026 जारी कर दिया है। अपना एप्लीकेशन स्टेटस चेक करने की पूरी जानकारी यहाँ पढ़ें। signature size",
+      "state recruitment commission photo resizer",
+      "rrb ntpc graduate application status 2026: 3,548 पदों पर भर्ती के लिए rrb ntpc graduate application status 2026 जारी कर दिया है। अपना एप्लीकेशन स्टेटस चेक करने की पूरी जानकारी यहाँ पढ़ें। photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "canara-bank-apprentice",
     "slug": "canara-bank-apprentice-photo-signature-resizer",
     "title": "Canara Bank Apprentice Recruitment 2026",
