@@ -6277,10 +6277,10 @@
     "vacancies": 500,
     "category": "postal",
     "notificationDate": "2026-11-06",
-    "lastDateToApply": "05-12-2026",
+    "lastDateToApply": "12-12-2026",
     "officialNotificationUrl": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
     "applyOnlineUrl": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
-    "status": "closing-soon",
+    "status": "active",
     "photo": {
       "widthCm": 3.5,
       "heightCm": 4.5,
@@ -6675,6 +6675,57 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-11-21"
+  },
+  {
+    "id": "upsc-combined-defence-services-examination-i",
+    "slug": "upsc-combined-defence-services-examination-i-photo-signature-resizer",
+    "title": "UPSC Combined Defence Services Examination (I), 2027",
+    "shortTitle": "UPSC Combined Defence Services Exam",
+    "board": "UPSC",
+    "vacancies": 451,
+    "category": "state-psc",
+    "notificationDate": "2026-12-02",
+    "lastDateToApply": "22-12-2026",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "upsc combined defence services examination i photo signature resizer",
+      "upsc combined defence services examination (i), 2027 photo size",
+      "upsc combined defence services examination (i), 2027 signature size",
+      "upsc photo resizer",
+      "upsc combined defence services examination (i), 2027 photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-02"
   },
   {
     "id": "iaf-electrician-aircraft-electrician-and-more",
