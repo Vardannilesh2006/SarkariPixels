@@ -3767,6 +3767,57 @@
     "lastUpdated": "2026-12-05"
   },
   {
+    "id": "up-police-si-start",
+    "slug": "up-police-si-start-photo-signature-resizer",
+    "title": "UP Police SI Recruitment 2026 (1668 Posts) - Start",
+    "shortTitle": "UP Police SI Recruitment 2026 (1668",
+    "board": "Government Recruitment Board",
+    "vacancies": 1668,
+    "category": "police",
+    "notificationDate": "2026-12-05",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+    "applyOnlineUrl": "https://sarkariresult.com.cm/up-police-si-2027/",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "up police si start photo signature resizer",
+      "up police si recruitment 2026 (1668 posts) - start photo size",
+      "up police si recruitment 2026 (1668 posts) - start signature size",
+      "government recruitment board photo resizer",
+      "up police si recruitment 2026 (1668 posts) - start photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-05"
+  },
+  {
     "id": "gsssb-gsssb-work-assistant",
     "slug": "gsssb-gsssb-work-assistant-photo-signature-resizer",
     "title": "GSSSB Work Assistant",
