@@ -4381,6 +4381,57 @@
     "lastUpdated": "2026-11-17"
   },
   {
+    "id": "stdd-st-promoter-health-promoter",
+    "slug": "stdd-st-promoter-health-promoter-photo-signature-resizer",
+    "title": "STDD ST Promoter / Health Promoter",
+    "shortTitle": "STDD ST Promoter / Health Promoter",
+    "board": "STDD",
+    "vacancies": 1182,
+    "category": "postal",
+    "notificationDate": "2026-12-08",
+    "lastDateToApply": "15-12-2026",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/stdd-st-promoter-health-promoter-recruitment-2026-3088708",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/stdd-st-promoter-health-promoter-recruitment-2026-3088708",
+    "status": "closing-soon",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "stdd st promoter health promoter photo signature resizer",
+      "stdd st promoter / health promoter photo size",
+      "stdd st promoter / health promoter signature size",
+      "stdd photo resizer",
+      "stdd st promoter / health promoter photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-08"
+  },
+  {
     "id": "ccl-apprentice",
     "slug": "ccl-apprentice-photo-signature-resizer",
     "title": "CCL Apprentice",
