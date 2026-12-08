@@ -3414,7 +3414,7 @@
     "vacancies": 1694,
     "category": "ssc",
     "notificationDate": "2026-11-18",
-    "lastDateToApply": "25-12-2026",
+    "lastDateToApply": "30-12-2026",
     "officialNotificationUrl": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-uttarakhand-constable-civil-police-3082036",
     "applyOnlineUrl": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-uttarakhand-constable-civil-police-3082036",
     "status": "active",
@@ -5141,6 +5141,57 @@
       "bpsc assistant education development officer signature size",
       "bpsc photo resizer",
       "bpsc assistant education development officer photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-08"
+  },
+  {
+    "id": "esic-insurance-medical-officer-grade-ii",
+    "slug": "esic-insurance-medical-officer-grade-ii-photo-signature-resizer",
+    "title": "ESIC Insurance Medical Officer Grade-II",
+    "shortTitle": "ESIC Insurance Medical Officer Grad",
+    "board": "ESIC",
+    "vacancies": 871,
+    "category": "postal",
+    "notificationDate": "2026-12-08",
+    "lastDateToApply": "01-02-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/esic-insurance-medical-officer-grade-ii-recruitment-2027-3088625",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/esic-insurance-medical-officer-grade-ii-recruitment-2027-3088625",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "esic insurance medical officer grade ii photo signature resizer",
+      "esic insurance medical officer grade-ii photo size",
+      "esic insurance medical officer grade-ii signature size",
+      "esic photo resizer",
+      "esic insurance medical officer grade-ii photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-12-08"
