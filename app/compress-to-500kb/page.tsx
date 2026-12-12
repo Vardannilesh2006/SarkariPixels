@@ -16,17 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-const howToSchema = {
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  name: "How to Compress a Photo or Document to 500KB for College Admissions",
-  step: [
-    { "@type": "HowToStep", position: 1, name: "Open Compress to 500KB", text: "Visit SarkariPixels and use the 'Reduce KB' tool or set a target of 500KB." },
-    { "@type": "HowToStep", position: 2, name: "Upload your file", text: "Upload your JPG, PNG, or scanned photo. It stays locally in your browser." },
-    { "@type": "HowToStep", position: 3, name: "Compress", text: "The tool compresses the image to just under 500KB at maximum quality." },
-    { "@type": "HowToStep", position: 4, name: "Download", text: "Download and upload to your college or university admission portal." },
-  ],
-};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -71,7 +60,6 @@ export default function CompressTo500KBPage() {
   const canonicalUrl = `${SITE_URL}/compress-to-500kb`;
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="min-h-screen flex flex-col" style={{ backgroundColor: "var(--color-bg)", color: "var(--color-text)" }}>
         <header className="sticky top-0 z-40 border-b" style={{ backgroundColor: "var(--color-bg)", borderColor: "var(--color-border)" }}>

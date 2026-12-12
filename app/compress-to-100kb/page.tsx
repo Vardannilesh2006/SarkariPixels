@@ -16,19 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-const howToSchema = {
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  name: "How to Compress a Photo to 100KB for UPSC, SSC, and Banking Exam Portals",
-  description: "Step-by-step instructions to compress photo to under 100KB for UPSC, SSC, RRB, and IBPS exam portal uploads.",
-  step: [
-    { "@type": "HowToStep", position: 1, name: "Open Compress to 100KB Tool", text: "Visit SarkariPixels and click 'Compress to 100KB' from the Target KB category." },
-    { "@type": "HowToStep", position: 2, name: "Upload your exam photo", text: "Drag or browse your JPG/PNG file. The image never leaves your browser." },
-    { "@type": "HowToStep", position: 3, name: "Automatic compression", text: "The tool iteratively compresses the JPEG to fit under 100KB while preserving face clarity." },
-    { "@type": "HowToStep", position: 4, name: "Download and submit", text: "Download the compressed photo and upload it to your UPSC, SSC, or RRB portal." },
-  ],
-  totalTime: "PT1M",
-};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -47,7 +34,6 @@ export default function CompressTo100KBPage() {
   const canonicalUrl = `${SITE_URL}/compress-to-100kb`;
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="min-h-screen flex flex-col" style={{ backgroundColor: "var(--color-bg)", color: "var(--color-text)" }}>
         <header className="sticky top-0 z-40 border-b" style={{ backgroundColor: "var(--color-bg)", borderColor: "var(--color-border)" }}>

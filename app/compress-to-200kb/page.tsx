@@ -16,17 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-const howToSchema = {
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  name: "How to Compress a Photo to 200KB for SSC, RRB, NTA Exam Portals",
-  step: [
-    { "@type": "HowToStep", position: 1, name: "Open the Tool", text: "Go to SarkariPixels and click 'Compress to 200KB' from the Target KB section." },
-    { "@type": "HowToStep", position: 2, name: "Upload Photo", text: "Upload your JPG or PNG. It stays on your device — zero server upload." },
-    { "@type": "HowToStep", position: 3, name: "Compress", text: "The tool auto-compresses to just under 200KB at maximum possible quality." },
-    { "@type": "HowToStep", position: 4, name: "Download", text: "Download the result and upload to your SSC / RRB / NTA application portal." },
-  ],
-};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -44,7 +33,6 @@ export default function CompressTo200KBPage() {
   const canonicalUrl = `${SITE_URL}/compress-to-200kb`;
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="min-h-screen flex flex-col" style={{ backgroundColor: "var(--color-bg)", color: "var(--color-text)" }}>
         <header className="sticky top-0 z-40 border-b" style={{ backgroundColor: "var(--color-bg)", borderColor: "var(--color-border)" }}>
