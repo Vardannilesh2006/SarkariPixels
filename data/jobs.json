@@ -156,6 +156,58 @@
     "lastUpdated": "2026-10-26"
   },
   {
+    "id": "railway-rrb-group-d-35-600",
+    "slug": "railway-rrb-group-d-35-600-photo-signature-resizer",
+    "title": "Railway RRB Group D Form (35,600 Posts)",
+    "shortTitle": "Railway RRB Group D Form (35,600 Po",
+    "board": "Government Recruitment Board",
+    "vacancies": 35600,
+    "category": "railway",
+    "notificationDate": "2026-12-18",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+    "applyOnlineUrl": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 320,
+      "heightPx": 412,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white background only",
+      "notes": "Passport size photo (35mm x 45mm), 30KB - 70KB JPEG. Frontal view showing full face with both ears visible. No caps or sunglasses."
+    },
+    "signature": {
+      "widthCm": 5,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on plain white paper",
+      "notes": "Sign in running handwriting with black ballpoint pen. Capital letter signatures will be rejected."
+    },
+    "rules": [
+      "White background is mandatory for Railway recruitment photograph.",
+      "Signature in BLOCK CAPITAL letters is strictly rejected by RRB AI screening.",
+      "Photo must be taken within last 6 months with clear facial visibility."
+    ],
+    "keywords": [
+      "railway rrb group d 35 600 photo signature resizer",
+      "railway rrb group d form (35,600 posts) photo size",
+      "railway rrb group d form (35,600 posts) signature size",
+      "government recruitment board photo resizer",
+      "railway rrb group d form (35,600 posts) photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "sarkari-bpsc-school-teacher-form-33320",
     "slug": "sarkari-bpsc-school-teacher-form-33320-photo-signature-resizer",
     "title": "BPSC School Teacher TRE 4.0 Recruitment 2026 (33,320 Posts) - Date Extend",
@@ -2846,6 +2898,57 @@
     "lastUpdated": "2026-12-05"
   },
   {
+    "id": "bgssl-bank-of-baroda-12-check-details-apply-process",
+    "slug": "bgssl-bank-of-baroda-12-check-details-apply-process-photo-signature-resizer",
+    "title": "BGSSL Recruitment 2026: Bank of Baroda की सहायक कंपनी में 2313 पदों पर भर्ती, 12वीं पास भी करें अप्लाई, Check Post Details & Apply Process",
+    "shortTitle": "BGSSL Recruitment 2026: Bank of Bar",
+    "board": "State Recruitment Commission",
+    "vacancies": 2313,
+    "category": "banking",
+    "notificationDate": "2026-12-18",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://dshelpingforever.co.in/bgssl-recruitment-2026.html",
+    "applyOnlineUrl": "https://dshelpingforever.co.in/bgssl-recruitment-2026.html",
+    "status": "active",
+    "photo": {
+      "widthPx": 200,
+      "heightPx": 230,
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "Dimensions 200 x 230 pixels, file size 20KB - 50KB. Neutral facial expression."
+    },
+    "signature": {
+      "widthPx": 140,
+      "heightPx": 60,
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink pen on white paper",
+      "notes": "Dimensions 140 x 60 pixels, file size 10KB - 20KB. Running handwriting only."
+    },
+    "rules": [
+      "Banking portals strictly reject signatures in CAPITAL LETTERS.",
+      "Left thumb impression and handwritten declaration are also required separately."
+    ],
+    "keywords": [
+      "bgssl bank of baroda 12 check details apply process photo signature resizer",
+      "bgssl recruitment 2026: bank of baroda की सहायक कंपनी में 2313 पदों पर भर्ती, 12वीं पास भी करें अप्लाई, check post details & apply process photo size",
+      "bgssl recruitment 2026: bank of baroda की सहायक कंपनी में 2313 पदों पर भर्ती, 12वीं पास भी करें अप्लाई, check post details & apply process signature size",
+      "state recruitment commission photo resizer",
+      "bgssl recruitment 2026: bank of baroda की सहायक कंपनी में 2313 पदों पर भर्ती, 12वीं पास भी करें अप्लाई, check post details & apply process photo upload specifications"
+    ],
+    "primaryToolId": "signature-resizer-10-20kb",
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "department-of-employment-and-training-sports-person-vil",
     "slug": "department-of-employment-and-training-sports-person-vil-photo-signature-resizer",
     "title": "Department of Employment and Training Sports Person, Village Panchayat Secretary and More",
@@ -4073,7 +4176,7 @@
       "up police si recruitment (1668 posts) photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
-    "lastUpdated": "2026-12-14"
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": "up-police-si-start",
@@ -5351,6 +5454,57 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-12-05"
+  },
+  {
+    "id": "kea-agriculture-officer-assistant-agriculture-officer",
+    "slug": "kea-agriculture-officer-assistant-agriculture-officer-photo-signature-resizer",
+    "title": "KEA Agriculture Officer, Assistant Agriculture Officer",
+    "shortTitle": "KEA Agriculture Officer, Assistant ",
+    "board": "KEA",
+    "vacancies": 1082,
+    "category": "postal",
+    "notificationDate": "2026-12-18",
+    "lastDateToApply": "31-12-2026",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/kea-ao-aao-recruitment-2026-27-3091805",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/kea-ao-aao-recruitment-2026-27-3091805",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "kea agriculture officer assistant agriculture officer photo signature resizer",
+      "kea agriculture officer, assistant agriculture officer photo size",
+      "kea agriculture officer, assistant agriculture officer signature size",
+      "kea photo resizer",
+      "kea agriculture officer, assistant agriculture officer photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-18"
   },
   {
     "id": "nlc-india-nlc-india-iti-graduate-apprentice",
