@@ -16,20 +16,6 @@ export const metadata: Metadata = {
   },
 };
 
-const howToSchema = {
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  name: "How to Compress a Photo to 50KB for Government Exam Portals",
-  description: "Step-by-step guide to reduce your photo or signature file size to under 50KB for SSC, UPSC, and other exam portal uploads using SarkariPixels.",
-  step: [
-    { "@type": "HowToStep", position: 1, name: "Open the Compress to 50KB Tool", text: "Go to SarkariPixels and click on the 'Compress to 50KB' tool from the Target KB section." },
-    { "@type": "HowToStep", position: 2, name: "Upload your photo or signature", text: "Click 'Browse' or drag your JPG/PNG file onto the upload zone. The file stays on your device." },
-    { "@type": "HowToStep", position: 3, name: "Preview the result", text: "The tool automatically compresses your image to under 50KB. Preview the output to check quality." },
-    { "@type": "HowToStep", position: 4, name: "Download the compressed file", text: "Click 'Download' to save the 50KB-or-less image ready for the exam portal upload field." },
-  ],
-  totalTime: "PT1M",
-  tool: [{ "@type": "HowToTool", name: "SarkariPixels Compress to 50KB — Free Browser Tool" }],
-};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -62,7 +48,6 @@ export default function CompressTo50KBPage() {
   const canonicalUrl = `${SITE_URL}/compress-to-50kb`;
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <div className="min-h-screen flex flex-col" style={{ backgroundColor: "var(--color-bg)", color: "var(--color-text)" }}>
         {/* Header */}

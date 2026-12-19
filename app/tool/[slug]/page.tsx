@@ -23,7 +23,9 @@ interface Props {
   params: Promise<{ slug: string }>;
 }
 
-// Pre-generate all 88 tool pages at build time
+// Pre-generate all tool pages at build time; unknown slugs 404.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return TOOLS.map((tool) => ({ slug: tool.id }));
 }
@@ -51,7 +53,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       url: canonicalUrl,
       type: "website",
+      images: [{ url: `${SITE_URL}/og-image.jpg`, width: 1200, height: 630, alt: title }],
     },
+    twitter: { card: "summary_large_image", title, description, images: [`${SITE_URL}/og-image.jpg`] },
     other: { "application-name": "SarkariPixels" },
   };
 }
@@ -66,7 +70,7 @@ export default async function ToolPage({ params }: Props) {
   const categoryLabel = CATEGORY_LABELS[tool.category];
   const catStyle = CATEGORY_COLORS[tool.category] || { color: "var(--color-muted)", bg: "var(--color-surface)" };
 
-  // Structured data — SoftwareApplication + FAQPage + HowTo + BreadcrumbList
+  // Structured data — SoftwareApplication + FAQPage + BreadcrumbList (HowTo retired: no rich results since Sep 2023)
   const faqSchema =
     content?.faqs && content.faqs.length > 0
       ? {
@@ -120,36 +124,6 @@ export default async function ToolPage({ params }: Props) {
     dateModified: new Date().toISOString().split("T")[0],
   };
 
-  const stepsList =
-    content?.howTo && content.howTo.length > 0
-      ? content.howTo.map((text, i) => ({
-          position: i + 1,
-          name: `Step ${i + 1}: ${registryEntry?.steps[i]?.title || `Action ${i + 1}`}`,
-          text,
-        }))
-      : (registryEntry?.steps || []).map((st) => ({
-          position: st.step,
-          name: `Step ${st.step}: ${st.title}`,
-          text: `Use ${tool.title} to complete ${st.title.toLowerCase()} directly in your browser.`,
-        }));
-
-  const howToSchema =
-    stepsList.length > 0
-      ? {
-          "@context": "https://schema.org",
-          "@type": "HowTo",
-          name: `How to use ${tool.title}`,
-          description: `Step-by-step guide to use ${tool.title} on SarkariPixels with client-side processing.`,
-          tool: { "@type": "HowToTool", name: "SarkariPixels" },
-          step: stepsList.map((step) => ({
-            "@type": "HowToStep",
-            position: step.position,
-            name: step.name,
-            text: step.text,
-          })),
-        }
-      : null;
-
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -190,12 +164,6 @@ export default async function ToolPage({ params }: Props) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-        />
-      )}
-      {howToSchema && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
         />
       )}
 
