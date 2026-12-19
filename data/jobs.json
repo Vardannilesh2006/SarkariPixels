@@ -208,6 +208,58 @@
     "lastUpdated": "2026-12-19"
   },
   {
+    "id": "rrb-group-d-level-1-35-600",
+    "slug": "rrb-group-d-level-1-35-600-photo-signature-resizer",
+    "title": "RRB Group D Vacancy 2027: रेलवे बोर्ड ने Level-1 के 35,600 पदों को दी मंजूरी, इस दिन से होगा ऑनलाइन आवेदन",
+    "shortTitle": "RRB Group D Vacancy 2027: रेलवे बोर",
+    "board": "State Recruitment Commission",
+    "vacancies": 35600,
+    "category": "railway",
+    "notificationDate": "2026-12-19",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://dshelpingforever.co.in/rrb-group-d-vacancy-2027.html",
+    "applyOnlineUrl": "https://dshelpingforever.co.in/rrb-group-d-vacancy-2027.html",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 320,
+      "heightPx": 412,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white background only",
+      "notes": "Passport size photo (35mm x 45mm), 30KB - 70KB JPEG. Frontal view showing full face with both ears visible. No caps or sunglasses."
+    },
+    "signature": {
+      "widthCm": 5,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on plain white paper",
+      "notes": "Sign in running handwriting with black ballpoint pen. Capital letter signatures will be rejected."
+    },
+    "rules": [
+      "White background is mandatory for Railway recruitment photograph.",
+      "Signature in BLOCK CAPITAL letters is strictly rejected by RRB AI screening.",
+      "Photo must be taken within last 6 months with clear facial visibility."
+    ],
+    "keywords": [
+      "rrb group d level 1 35 600 photo signature resizer",
+      "rrb group d vacancy 2027: रेलवे बोर्ड ने level-1 के 35,600 पदों को दी मंजूरी, इस दिन से होगा ऑनलाइन आवेदन photo size",
+      "rrb group d vacancy 2027: रेलवे बोर्ड ने level-1 के 35,600 पदों को दी मंजूरी, इस दिन से होगा ऑनलाइन आवेदन signature size",
+      "state recruitment commission photo resizer",
+      "rrb group d vacancy 2027: रेलवे बोर्ड ने level-1 के 35,600 पदों को दी मंजूरी, इस दिन से होगा ऑनलाइन आवेदन photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-19"
+  },
+  {
     "id": "sarkari-bpsc-school-teacher-form-33320",
     "slug": "sarkari-bpsc-school-teacher-form-33320-photo-signature-resizer",
     "title": "BPSC School Teacher TRE 4.0 Recruitment 2026 (33,320 Posts) - Date Extend",
@@ -634,10 +686,10 @@
     "vacancies": 17735,
     "category": "ssc",
     "notificationDate": "2026-11-02",
-    "lastDateToApply": "18-12-2026",
+    "lastDateToApply": "19-12-2026",
     "officialNotificationUrl": "https://www.freejobalert.com/articles/upessc-tgt-recruitment-2026-17735-posts-3075551",
     "applyOnlineUrl": "https://www.freejobalert.com/articles/upessc-tgt-recruitment-2026-17735-posts-3075551",
-    "status": "closed",
+    "status": "closing-soon",
     "photo": {
       "widthCm": 3.5,
       "heightCm": 4.5,
@@ -674,7 +726,7 @@
       "upessc assistant teacher (graduate pay scale) photo upload specifications"
     ],
     "primaryToolId": "ssc-cgl-photo-resizer",
-    "lastUpdated": "2026-12-18"
+    "lastUpdated": "2026-12-19"
   },
   {
     "id": "upessc-tgt-17-735",
@@ -3008,10 +3060,10 @@
     "vacancies": 2197,
     "category": "police",
     "notificationDate": "2026-12-01",
-    "lastDateToApply": "16-12-2026",
+    "lastDateToApply": "26-12-2026",
     "officialNotificationUrl": "https://www.freejobalert.com/articles/slprb-ap-police-recruitment-2026-apply-online-for-2050-constbale-si-driver-and-more-posts-3067847",
     "applyOnlineUrl": "https://www.freejobalert.com/articles/slprb-ap-police-recruitment-2026-apply-online-for-2050-constbale-si-driver-and-more-posts-3067847",
-    "status": "closed",
+    "status": "closing-soon",
     "photo": {
       "widthCm": 3.5,
       "heightCm": 4.5,
@@ -3048,7 +3100,7 @@
       "slprb ap police constable, si, driver and more photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
-    "lastUpdated": "2026-12-16"
+    "lastUpdated": "2026-12-19"
   },
   {
     "id": "tnrd-village-panchayat-secretary",
@@ -7648,6 +7700,57 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-11-30"
+  },
+  {
+    "id": "hprca-assistant-forest-guards",
+    "slug": "hprca-assistant-forest-guards-photo-signature-resizer",
+    "title": "HPRCA Assistant Forest Guards",
+    "shortTitle": "HPRCA Assistant Forest Guards",
+    "board": "HPRCA",
+    "vacancies": 468,
+    "category": "postal",
+    "notificationDate": "2026-12-19",
+    "lastDateToApply": "27-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/hprca-assistant-forest-guards-recruitment-2026-3092294",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/hprca-assistant-forest-guards-recruitment-2026-3092294",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "hprca assistant forest guards photo signature resizer",
+      "hprca assistant forest guards photo size",
+      "hprca assistant forest guards signature size",
+      "hprca photo resizer",
+      "hprca assistant forest guards photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-19"
   },
   {
     "id": "ksfes-fire-fighter",
