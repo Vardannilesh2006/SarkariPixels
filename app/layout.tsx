@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     "IBPS photo size",
     "government exam photo",
   ],
-  authors: [{ name: "SarkariPixels" }],
-  creator: "SarkariPixels",
+  authors: [{ name: "Nilesh Verma", url: "https://getopeningact.com/about/" }],
+  creator: "Nilesh Verma",
   publisher: "SarkariPixels",
   robots: {
     index: true,
@@ -180,6 +180,7 @@ export default function RootLayout({
         "height": 512
       },
       "description": "SarkariPixels is a free browser-based photo resizer that helps Indian government exam applicants compress and resize photos to exact portal specifications for SSC, UPSC, BPSC, RRB, IBPS, NTA, and state PSC exams.",
+      "founder": { "@id": "https://getopeningact.com/about/#person" },
       "sameAs": [
         "https://www.instagram.com/sarkaripixcel"
       ],
@@ -216,6 +217,42 @@ export default function RootLayout({
       "operatingSystem": "All",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
       "description": "Free browser-based photo resizer and compressor for government exam portals."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://getopeningact.com/about/#person",
+      "name": "Nilesh Verma",
+      "alternateName": "Nilesh Kumar Verma",
+      "description": "Nilesh Verma is a Bettiah, Bihar-based independent builder and founder of Opening Act, WeLovePDF, SarkariPixels, VeloClip and Zenlora.",
+      "url": "https://getopeningact.com/about/",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Bettiah, Bihar, India",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bettiah",
+          "addressRegion": "Bihar",
+          "addressCountry": "IN"
+        }
+      },
+      "jobTitle": "Founder",
+      "founder": [
+        { "@type": "Organization", "name": "Opening Act", "url": "https://getopeningact.com/" },
+        { "@type": "Organization", "name": "WeLovePDF", "url": "https://www.welovepdf.best/" },
+        { "@type": "Organization", "name": "SarkariPixels", "url": "https://sarkaripixels.online/" },
+        { "@type": "Organization", "name": "VeloClip", "url": "https://veloclip-media.vercel.app/" },
+        { "@type": "Organization", "name": "Zenlora", "url": "https://zenlora.store/" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/nileshverma_817/",
+        "https://github.com/Vardannilesh2006",
+        "https://www.quora.com/profile/Nilesh-Verma-407",
+        "https://www.welovepdf.best/about-us",
+        "https://www.sortlist.com/agency/opening-act",
+        "https://www.goodfirms.co/company/opening-act",
+        "https://x.com/getopeningact",
+        "https://www.pinterest.com/getopeningact/"
+      ]
     }
   ]
 }`}

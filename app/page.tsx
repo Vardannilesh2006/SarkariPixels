@@ -667,6 +667,13 @@ export default function HomePage() {
               &copy; {new Date().getFullYear()} SarkariPixels. All rights reserved.
             </span>
             <span className="t-caption hidden sm:inline" style={{ color: "var(--color-muted)" }}>•</span>
+            <span className="t-caption">
+              Built by{" "}
+              <a href="https://getopeningact.com/about/" rel="author" className="hover:underline">
+                Nilesh Verma of Bettiah, Bihar
+              </a>
+            </span>
+            <span className="t-caption hidden sm:inline" style={{ color: "var(--color-muted)" }}>•</span>
             <InstagramLink variant="footer-item" showHandle={true} />
           </div>
           <span className="t-caption">
