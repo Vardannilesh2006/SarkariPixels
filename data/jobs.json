@@ -7090,6 +7090,57 @@
     "lastUpdated": "2026-11-23"
   },
   {
+    "id": "nlc-graduate-apprentice-technician-apprentice",
+    "slug": "nlc-graduate-apprentice-technician-apprentice-photo-signature-resizer",
+    "title": "NLC Graduate Apprentice & Technician Apprentice",
+    "shortTitle": "NLC Graduate Apprentice & Technicia",
+    "board": "NLC",
+    "vacancies": 544,
+    "category": "postal",
+    "notificationDate": "2026-12-21",
+    "lastDateToApply": "06-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/nlc-apprentice-recruitment-2026-3092383",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/nlc-apprentice-recruitment-2026-3092383",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "nlc graduate apprentice technician apprentice photo signature resizer",
+      "nlc graduate apprentice & technician apprentice photo size",
+      "nlc graduate apprentice & technician apprentice signature size",
+      "nlc photo resizer",
+      "nlc graduate apprentice & technician apprentice photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-21"
+  },
+  {
     "id": "uco-bank-uco-bank-apprentice",
     "slug": "uco-bank-uco-bank-apprentice-photo-signature-resizer",
     "title": "UCO Bank Apprentice",
