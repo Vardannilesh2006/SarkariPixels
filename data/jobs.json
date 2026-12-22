@@ -2180,7 +2180,7 @@
       "rrc er apprentice recruitment 2026-27 photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
-    "lastUpdated": "2026-12-19"
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "ongc-apprentice",
@@ -7343,6 +7343,108 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-12-07"
+  },
+  {
+    "id": "crpf-staff-nurse-asi-head-constable-and-other",
+    "slug": "crpf-staff-nurse-asi-head-constable-and-other-photo-signature-resizer",
+    "title": "CRPF Staff Nurse, ASI, Head Constable and other posts",
+    "shortTitle": "CRPF Staff Nurse, ASI, Head Constab",
+    "board": "CRPF",
+    "vacancies": 502,
+    "category": "police",
+    "notificationDate": "2026-12-22",
+    "lastDateToApply": "30-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/crpf-paramedical-staff-recruitment-2027-3093224",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/crpf-paramedical-staff-recruitment-2027-3093224",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "crpf staff nurse asi head constable and other photo signature resizer",
+      "crpf staff nurse, asi, head constable and other posts photo size",
+      "crpf staff nurse, asi, head constable and other posts signature size",
+      "crpf photo resizer",
+      "crpf staff nurse, asi, head constable and other posts photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-22"
+  },
+  {
+    "id": "crpf-paramedical-staff-for-502-check-eligibility-salary",
+    "slug": "crpf-paramedical-staff-for-502-check-eligibility-salary-photo-signature-resizer",
+    "title": "CRPF Paramedical Staff Recruitment 2027: Apply Online For 502 Posts, Check Eligibility, Salary, PET/PST, Exam Pattern & Apply Process",
+    "shortTitle": "CRPF Paramedical Staff Recruitment ",
+    "board": "State Recruitment Commission",
+    "vacancies": 502,
+    "category": "police",
+    "notificationDate": "2026-12-22",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://dshelpingforever.co.in/crpf-paramedical-staff-recruitment-2027.html",
+    "applyOnlineUrl": "https://dshelpingforever.co.in/crpf-paramedical-staff-recruitment-2027.html",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "crpf paramedical staff for 502 check eligibility salary photo signature resizer",
+      "crpf paramedical staff recruitment 2027: apply online for 502 posts, check eligibility, salary, pet/pst, exam pattern & apply process photo size",
+      "crpf paramedical staff recruitment 2027: apply online for 502 posts, check eligibility, salary, pet/pst, exam pattern & apply process signature size",
+      "state recruitment commission photo resizer",
+      "crpf paramedical staff recruitment 2027: apply online for 502 posts, check eligibility, salary, pet/pst, exam pattern & apply process photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-22"
   },
   {
     "id": "uppsc-samiksha-adhikari-aro-care-taker-and-more",
