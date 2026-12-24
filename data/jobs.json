@@ -1341,6 +1341,110 @@
     "lastUpdated": "2026-11-17"
   },
   {
+    "id": "western-railway-act-apprentice",
+    "slug": "western-railway-act-apprentice-photo-signature-resizer",
+    "title": "Western Railway Act Apprentice",
+    "shortTitle": "Western Railway Act Apprentice",
+    "board": "Western Railway",
+    "vacancies": 6473,
+    "category": "railway",
+    "notificationDate": "2026-12-24",
+    "lastDateToApply": "23-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/rrc-western-railway-apprentice-recruitment-2026-3093774",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/rrc-western-railway-apprentice-recruitment-2026-3093774",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 320,
+      "heightPx": 412,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white background only",
+      "notes": "Passport size photo (35mm x 45mm), 30KB - 70KB JPEG. Frontal view showing full face with both ears visible. No caps or sunglasses."
+    },
+    "signature": {
+      "widthCm": 5,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on plain white paper",
+      "notes": "Sign in running handwriting with black ballpoint pen. Capital letter signatures will be rejected."
+    },
+    "rules": [
+      "White background is mandatory for Railway recruitment photograph.",
+      "Signature in BLOCK CAPITAL letters is strictly rejected by RRB AI screening.",
+      "Photo must be taken within last 6 months with clear facial visibility."
+    ],
+    "keywords": [
+      "western railway act apprentice photo signature resizer",
+      "western railway act apprentice photo size",
+      "western railway act apprentice signature size",
+      "western railway photo resizer",
+      "western railway act apprentice photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "railway-rrc-wr-apprentice",
+    "slug": "railway-rrc-wr-apprentice-photo-signature-resizer",
+    "title": "Railway RRC WR Apprentice Recruitment 2027 (6473 Posts)",
+    "shortTitle": "Railway RRC WR Apprentice Recruitme",
+    "board": "Government Recruitment Board",
+    "vacancies": 6473,
+    "category": "railway",
+    "notificationDate": "2026-12-24",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+    "applyOnlineUrl": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 320,
+      "heightPx": 412,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white background only",
+      "notes": "Passport size photo (35mm x 45mm), 30KB - 70KB JPEG. Frontal view showing full face with both ears visible. No caps or sunglasses."
+    },
+    "signature": {
+      "widthCm": 5,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on plain white paper",
+      "notes": "Sign in running handwriting with black ballpoint pen. Capital letter signatures will be rejected."
+    },
+    "rules": [
+      "White background is mandatory for Railway recruitment photograph.",
+      "Signature in BLOCK CAPITAL letters is strictly rejected by RRB AI screening.",
+      "Photo must be taken within last 6 months with clear facial visibility."
+    ],
+    "keywords": [
+      "railway rrc wr apprentice photo signature resizer",
+      "railway rrc wr apprentice recruitment 2027 (6473 posts) photo size",
+      "railway rrc wr apprentice recruitment 2027 (6473 posts) signature size",
+      "government recruitment board photo resizer",
+      "railway rrc wr apprentice recruitment 2027 (6473 posts) photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-24"
+  },
+  {
     "id": "ibps-clerk-recruitment-2026",
     "slug": "ibps-clerk-photo-signature-resizer",
     "title": "IBPS Clerk CRP XIV Recruitment 2026",
@@ -1763,6 +1867,57 @@
       "rrc sr apprentice recruitment 2026 (4471 posts) signature size",
       "government recruitment board photo resizer",
       "rrc sr apprentice recruitment 2026 (4471 posts) photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-24"
+  },
+  {
+    "id": "upsrtc-conductor",
+    "slug": "upsrtc-conductor-photo-signature-resizer",
+    "title": "UPSRTC Conductor",
+    "shortTitle": "UPSRTC Conductor",
+    "board": "UPSRTC",
+    "vacancies": 4087,
+    "category": "postal",
+    "notificationDate": "2026-12-24",
+    "lastDateToApply": "08-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/upsrtc-conductor-recruitment-2026-3094063",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/upsrtc-conductor-recruitment-2026-3094063",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "upsrtc conductor photo signature resizer",
+      "upsrtc conductor photo size",
+      "upsrtc conductor signature size",
+      "upsrtc photo resizer",
+      "upsrtc conductor photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-12-24"
@@ -2652,10 +2807,10 @@
     "vacancies": 2698,
     "category": "police",
     "notificationDate": "2026-11-06",
-    "lastDateToApply": "10-12-2026",
+    "lastDateToApply": "31-12-2026",
     "officialNotificationUrl": "https://www.freejobalert.com/articles/manipur-police-recruitment-2026-2698-constable-si-and-other-posts-3079176",
     "applyOnlineUrl": "https://www.freejobalert.com/articles/manipur-police-recruitment-2026-2698-constable-si-and-other-posts-3079176",
-    "status": "closed",
+    "status": "closing-soon",
     "photo": {
       "widthCm": 3.5,
       "heightCm": 4.5,
@@ -2692,7 +2847,7 @@
       "manipur police constable, si and other posts photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
-    "lastUpdated": "2026-12-10"
+    "lastUpdated": "2026-12-24"
   },
   {
     "id": "upessc-upessc-principal-headmaster",
@@ -5506,6 +5661,57 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-11-30"
+  },
+  {
+    "id": "ossc-combined-graduate-level-group-b-and-c",
+    "slug": "ossc-combined-graduate-level-group-b-and-c-photo-signature-resizer",
+    "title": "OSSC Combined Graduate Level Group B and C",
+    "shortTitle": "OSSC Combined Graduate Level Group ",
+    "board": "OSSC",
+    "vacancies": 1133,
+    "category": "ssc",
+    "notificationDate": "2026-12-24",
+    "lastDateToApply": "N/A",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/ossc-cgl-recruitment-2026-3093874",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/ossc-cgl-recruitment-2026-3093874",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "White or very light grey background",
+      "notes": "SSC standard 3.5cm x 4.5cm photo or live webcam capture. Both ears must be visible without cap or spectacles."
+    },
+    "signature": {
+      "widthCm": 4,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black or dark blue ballpoint pen",
+      "notes": "Signature must be 4.0cm width x 2.0cm height with file size strictly between 10KB and 20KB."
+    },
+    "rules": [
+      "SSC portal strictly rejects signature if size is less than 10KB or more than 20KB.",
+      "Both ears must be clearly visible, looking directly at the camera with neutral expression."
+    ],
+    "keywords": [
+      "ossc combined graduate level group b and c photo signature resizer",
+      "ossc combined graduate level group b and c photo size",
+      "ossc combined graduate level group b and c signature size",
+      "ossc photo resizer",
+      "ossc combined graduate level group b and c photo upload specifications"
+    ],
+    "primaryToolId": "ssc-cgl-photo-resizer",
+    "lastUpdated": "2026-12-24"
   },
   {
     "id": "olm-block-accountant-cum-mis-assistant-block-manager-an",
@@ -8927,6 +9133,57 @@
     "lastUpdated": "2026-11-19"
   },
   {
+    "id": "jkssb-junior-assistant-junior-secretariat-assistant",
+    "slug": "jkssb-junior-assistant-junior-secretariat-assistant-photo-signature-resizer",
+    "title": "JKSSB Junior Assistant, Junior Secretariat Assistant",
+    "shortTitle": "JKSSB Junior Assistant, Junior Secr",
+    "board": "JKSSB",
+    "vacancies": 409,
+    "category": "state-psc",
+    "notificationDate": "2026-12-24",
+    "lastDateToApply": "03-02-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-junior-assistant-3094164",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-junior-assistant-3094164",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "jkssb junior assistant junior secretariat assistant photo signature resizer",
+      "jkssb junior assistant, junior secretariat assistant photo size",
+      "jkssb junior assistant, junior secretariat assistant signature size",
+      "jkssb photo resizer",
+      "jkssb junior assistant, junior secretariat assistant photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-24"
+  },
+  {
     "id": "sdsc-shar-trade-apprentice-diploma-and-more",
     "slug": "sdsc-shar-trade-apprentice-diploma-and-more-photo-signature-resizer",
     "title": "SDSC SHAR Trade Apprentice, Diploma and More",
@@ -9027,5 +9284,56 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-11-09"
+  },
+  {
+    "id": "uiic-assistant",
+    "slug": "uiic-assistant-photo-signature-resizer",
+    "title": "UIIC Assistant",
+    "shortTitle": "UIIC Assistant",
+    "board": "UIIC",
+    "vacancies": 400,
+    "category": "postal",
+    "notificationDate": "2026-12-24",
+    "lastDateToApply": "14-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/uiic-assistant-recruitment-2026-3093749",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 350,
+      "heightPx": 450,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Light or white background",
+      "notes": "3.5 x 4.5 cm with clear frontal lighting. File size 20KB to 50KB."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 10,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white background",
+      "notes": "140 x 60 pixels, file size 10KB - 20KB."
+    },
+    "rules": [
+      "Check commission-specific guidelines for Hindi and English signature requirements.",
+      "File format must strictly be JPEG/JPG."
+    ],
+    "keywords": [
+      "uiic assistant photo signature resizer",
+      "uiic assistant photo size",
+      "uiic assistant signature size",
+      "uiic photo resizer",
+      "uiic assistant photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-24"
   }
 ]
