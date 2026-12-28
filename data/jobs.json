@@ -260,6 +260,58 @@
     "lastUpdated": "2026-12-28"
   },
   {
+    "id": "rrb-group-d",
+    "slug": "rrb-group-d-photo-signature-resizer",
+    "title": "RRB Group D",
+    "shortTitle": "RRB Group D",
+    "board": "RRB",
+    "vacancies": 35600,
+    "category": "railway",
+    "notificationDate": "2026-12-28",
+    "lastDateToApply": "03-02-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/rrb-group-d-recruitment-2027-3094452",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 320,
+      "heightPx": 412,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white background only",
+      "notes": "Passport size photo (35mm x 45mm), 30KB - 70KB JPEG. Frontal view showing full face with both ears visible. No caps or sunglasses."
+    },
+    "signature": {
+      "widthCm": 5,
+      "heightCm": 2,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 30,
+      "maxKB": 70,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on plain white paper",
+      "notes": "Sign in running handwriting with black ballpoint pen. Capital letter signatures will be rejected."
+    },
+    "rules": [
+      "White background is mandatory for Railway recruitment photograph.",
+      "Signature in BLOCK CAPITAL letters is strictly rejected by RRB AI screening.",
+      "Photo must be taken within last 6 months with clear facial visibility."
+    ],
+    "keywords": [
+      "rrb group d photo signature resizer",
+      "rrb group d photo size",
+      "rrb group d signature size",
+      "rrb photo resizer",
+      "rrb group d photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "sarkari-bpsc-school-teacher-form-33320",
     "slug": "sarkari-bpsc-school-teacher-form-33320-photo-signature-resizer",
     "title": "BPSC School Teacher TRE 4.0 Recruitment 2026 (33,320 Posts) - Date Extend",
@@ -4845,6 +4897,57 @@
     "lastUpdated": "2026-12-28"
   },
   {
+    "id": "jkssb-constable-executive-police",
+    "slug": "jkssb-constable-executive-police-photo-signature-resizer",
+    "title": "JKSSB Constable (Executive Police)",
+    "shortTitle": "JKSSB Constable (Executive Police)",
+    "board": "JKSSB",
+    "vacancies": 1346,
+    "category": "police",
+    "notificationDate": "2026-12-28",
+    "lastDateToApply": "09-03-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-executive-police-3094708",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-executive-police-3094708",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "jkssb constable executive police photo signature resizer",
+      "jkssb constable (executive police) photo size",
+      "jkssb constable (executive police) signature size",
+      "jkssb photo resizer",
+      "jkssb constable (executive police) photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "sssc-punjab-haryana-high-court-sssc-punjab-haryana-high-court-clerk-photo-signat",
     "slug": "sssc-punjab-haryana-high-court-sssc-punjab-haryana-high-court-clerk-photo-signat",
     "title": "SSSC Punjab and Haryana High Court Clerk",
@@ -5814,6 +5917,57 @@
     ],
     "primaryToolId": "smart-resizer",
     "lastUpdated": "2026-12-05"
+  },
+  {
+    "id": "jkssb-constable-armed-constable-sdrf",
+    "slug": "jkssb-constable-armed-constable-sdrf-photo-signature-resizer",
+    "title": "JKSSB Constable (Armed), Constable (SDRF)",
+    "shortTitle": "JKSSB Constable (Armed), Constable ",
+    "board": "JKSSB",
+    "vacancies": 1111,
+    "category": "police",
+    "notificationDate": "2026-12-28",
+    "lastDateToApply": "16-03-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/jkssb-recruitment-2026-constable-armed-constable-sdrf-3094704",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "jkssb constable armed constable sdrf photo signature resizer",
+      "jkssb constable (armed), constable (sdrf) photo size",
+      "jkssb constable (armed), constable (sdrf) signature size",
+      "jkssb photo resizer",
+      "jkssb constable (armed), constable (sdrf) photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-28"
   },
   {
     "id": "kea-agriculture-officer-assistant-agriculture-officer",
