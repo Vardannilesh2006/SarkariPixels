@@ -1563,6 +1563,57 @@
     "lastUpdated": "2026-10-26"
   },
   {
+    "id": "cgssb-constable-excise-constable-and-more",
+    "slug": "cgssb-constable-excise-constable-and-more-photo-signature-resizer",
+    "title": "CGSSB Constable, Excise Constable and More",
+    "shortTitle": "CGSSB Constable, Excise Constable a",
+    "board": "CGSSB",
+    "vacancies": 5659,
+    "category": "police",
+    "notificationDate": "2026-12-29",
+    "lastDateToApply": "18-01-2027",
+    "officialNotificationUrl": "https://www.freejobalert.com/articles/cgssb-recruitment-2026-constable-excise-constable-3094965",
+    "applyOnlineUrl": "https://www.freejobalert.com/articles/cgssb-recruitment-2026-constable-excise-constable-3094965",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "cgssb constable excise constable and more photo signature resizer",
+      "cgssb constable, excise constable and more photo size",
+      "cgssb constable, excise constable and more signature size",
+      "cgssb photo resizer",
+      "cgssb constable, excise constable and more photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2026-12-29"
+  },
+  {
     "id": "top-government-jobs-december-12-5-414-10-12-last-date",
     "slug": "top-government-jobs-december-12-5-414-10-12-last-date-photo-signature-resizer",
     "title": "Top Government Jobs December 2026: 12 बड़ी सरकारी भर्तियां, 5,414 पद – 10वीं, 12वीं और ग्रेजुएट के लिए Last Date के हिसाब से पूरी लिस्ट",
@@ -7906,7 +7957,7 @@
       "crpf paramedical staff recruitment 2027: apply online for 502 posts, check eligibility, salary, pet/pst, exam pattern & apply process photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
-    "lastUpdated": "2026-12-26"
+    "lastUpdated": "2026-12-29"
   },
   {
     "id": "uppsc-samiksha-adhikari-aro-care-taker-and-more",
@@ -8478,10 +8529,10 @@
     "vacancies": 458,
     "category": "state-psc",
     "notificationDate": "2026-11-02",
-    "lastDateToApply": "29-12-2026",
+    "lastDateToApply": "08-01-2027",
     "officialNotificationUrl": "https://www.freejobalert.com/articles/jkssb-junior-engineer-civil-recruitment-2026-3076234",
     "applyOnlineUrl": "https://www.freejobalert.com/articles/jkssb-junior-engineer-civil-recruitment-2026-3076234",
-    "status": "closing-soon",
+    "status": "active",
     "photo": {
       "widthCm": 3.5,
       "heightCm": 4.5,
