@@ -127,6 +127,15 @@ export default function CompressTo200KBPage() {
               </div>
             </div>
           </section>
+          {/* Unique guide 2026-12-30 */}
+          <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }}>
+            <div className="max-w-3xl mx-auto">
+              <h2 className="t-h2 mb-6">200KB: document uploads for SSC, railway and NTA forms</h2>
+              <p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>A 200KB budget usually belongs to documents — marksheets, category certificates, ID proofs — rather than photos. Two or three grayscale pages fit comfortably; a long colour scan does not. The fastest fix is rarely stronger compression: remove blank backs, scan in grayscale, and crop the desk and shadows out of phone photos of certificates.</p><p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>Watch for the opposite error too. Some portals set a minimum size or reject files that look over-compressed and unreadable during document verification, weeks after the form was accepted.</p>
+              <ul style={{ color: "var(--color-muted)", lineHeight: "1.8", paddingLeft: "20px", listStyle: "disc" }}><li>Merge only the pages the notification asks for; extra pages eat the budget.</li><li>Grayscale beats colour for text certificates at the same KB size.</li><li>Check percentage figures, dates and certificate numbers at 100% zoom after compressing.</li><li>Related: <a href="/compress-to-500kb">Compress to 500KB</a> for admission portals.</li></ul>
+            </div>
+          </section>
+
           <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }} aria-labelledby="faq-heading">
             <div className="max-w-3xl mx-auto">
               <h2 id="faq-heading" className="t-h2 mb-8 text-center">Frequently Asked Questions</h2>
