@@ -97,6 +97,15 @@ export default function CompressForSSCUPSCPage() {
               <p className="t-caption mt-3 text-center">Specs verified against official SSC and UPSC notifications. Last reviewed: September 2026.</p>
             </div>
           </section>
+          {/* Unique guide 2026-12-30 */}
+          <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }}>
+            <div className="max-w-3xl mx-auto">
+              <h2 className="t-h2 mb-6">SSC vs UPSC photo rules: read the current notification</h2>
+              <p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>SSC and UPSC do not share one photo rule. SSC forms have commonly asked for a 20-50KB JPG photo with a 10-20KB signature, while UPSC allows larger files and has required the candidate name and date of photo printed on the image in recent cycles. Limits and the name-date rule can change between notifications, so last year's screenshot is not a safe guide.</p><p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>Prepare in this order: read the current notification's photo/signature table, set exact dimensions, add name and date only if asked, then compress into the stated KB band. Doing compression first and dimensions later usually means redoing both.</p>
+              <ul style={{ color: "var(--color-muted)", lineHeight: "1.8", paddingLeft: "20px", listStyle: "disc" }}><li>Name and date of photo: add only when the notification asks; unwanted text can also cause rejection.</li><li>White or light background, recent photo, face clearly visible — these checks are human, not just technical.</li><li>Signature on plain white paper with black or blue ink as specified.</li><li>Exact-size tools: <a href="/compress-to-50kb">50KB</a>, <a href="/compress-to-100kb">100KB</a>, <a href="/compress-to-200kb">200KB</a>.</li></ul>
+            </div>
+          </section>
+
           <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }} aria-labelledby="faq-heading">
             <div className="max-w-3xl mx-auto">
               <h2 id="faq-heading" className="t-h2 mb-8 text-center">SSC &amp; UPSC Photo FAQ</h2>
