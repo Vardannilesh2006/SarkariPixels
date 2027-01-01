@@ -1292,6 +1292,57 @@
     "lastUpdated": "2026-10-26"
   },
   {
+    "id": "wb-police-constable-for-11-056-check-eligibility-physic",
+    "slug": "wb-police-constable-for-11-056-check-eligibility-physic-photo-signature-resizer",
+    "title": "WB Police Constable Recruitment 2027: Apply Online For 11,056 Posts, Check Eligibility, Physical, Exam Pattern & Apply Process",
+    "shortTitle": "WB Police Constable Recruitment 202",
+    "board": "State Recruitment Commission",
+    "vacancies": 11056,
+    "category": "police",
+    "notificationDate": "2027-01-01",
+    "lastDateToApply": "Check Notification",
+    "officialNotificationUrl": "https://dshelpingforever.co.in/wb-police-constable-recruitment.html",
+    "applyOnlineUrl": "https://dshelpingforever.co.in/wb-police-constable-recruitment.html",
+    "status": "active",
+    "photo": {
+      "widthCm": 3.5,
+      "heightCm": 4.5,
+      "widthPx": 413,
+      "heightPx": 531,
+      "minKB": 20,
+      "maxKB": 50,
+      "dpi": 300,
+      "format": "JPG/JPEG",
+      "background": "Plain white or light grey background",
+      "notes": "3.5 cm x 4.5 cm with minimum 70% to 80% face coverage. Clear frontal view without shadow."
+    },
+    "signature": {
+      "widthCm": 3.5,
+      "heightCm": 1.5,
+      "widthPx": 140,
+      "heightPx": 60,
+      "minKB": 5,
+      "maxKB": 20,
+      "dpi": 200,
+      "format": "JPG/JPEG",
+      "inkColor": "Black ink on white paper",
+      "notes": "3.5cm x 1.5cm signature strictly between 5KB and 20KB."
+    },
+    "rules": [
+      "Clear white or light grey background only.",
+      "Signature must be in black ink on white paper; blue gel pen or blurry images cause rejection."
+    ],
+    "keywords": [
+      "wb police constable for 11 056 check eligibility physic photo signature resizer",
+      "wb police constable recruitment 2027: apply online for 11,056 posts, check eligibility, physical, exam pattern & apply process photo size",
+      "wb police constable recruitment 2027: apply online for 11,056 posts, check eligibility, physical, exam pattern & apply process signature size",
+      "state recruitment commission photo resizer",
+      "wb police constable recruitment 2027: apply online for 11,056 posts, check eligibility, physical, exam pattern & apply process photo upload specifications"
+    ],
+    "primaryToolId": "smart-resizer",
+    "lastUpdated": "2027-01-01"
+  },
+  {
     "id": "bihar-health-department-cho-staff-nurse-lab-technician",
     "slug": "bihar-health-department-cho-staff-nurse-lab-technician-photo-signature-resizer",
     "title": "Bihar Health Department Vacancy 2026: बिहार स्वास्थ्य विभाग में CHO, Staff Nurse और Lab Technician सहित 11,000 पदों पर भर्ती - जाने योग्यता,आयु सीमा,आवेदन तिथि",
@@ -8724,7 +8775,7 @@
       "crpf paramedical staff recruitment 2027: apply online for 502 posts, check eligibility, salary, pet/pst, exam pattern & apply process photo upload specifications"
     ],
     "primaryToolId": "smart-resizer",
-    "lastUpdated": "2026-12-31"
+    "lastUpdated": "2027-01-01"
   },
   {
     "id": "uppsc-samiksha-adhikari-aro-care-taker-and-more",
