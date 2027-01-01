@@ -90,6 +90,15 @@ export default function CompressTo100KBPage() {
               </div>
             </div>
           </section>
+          {/* Unique guide 2026-12-30 */}
+          <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }}>
+            <div className="max-w-3xl mx-auto">
+              <h2 className="t-h2 mb-6">100KB: the comfortable middle for UPSC and RRB uploads</h2>
+              <p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>At 100KB a passport-size photo keeps noticeably more detail than at 50KB, which is why UPSC signature limits and several RRB and state PSC photo limits sit near this mark. If your portal allows 100KB, use the headroom: compressing to 30KB when 100KB is allowed only throws away clarity the verifier could have used.</p><p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>Documents are different from photos. A one-page certificate scanned in colour can exceed 100KB easily; grayscale scanning and cropping blank margins bring it down without blurring seals or signatures.</p>
+              <ul style={{ color: "var(--color-muted)", lineHeight: "1.8", paddingLeft: "20px", listStyle: "disc" }}><li>Confirm whether the 100KB limit is for photo, signature or document — they rarely match.</li><li>Aim just under the limit, not at half of it, for maximum readable detail.</li><li>Re-open the downloaded file and read the smallest text before uploading.</li><li>Related: <a href="/compress-to-50kb">Compress to 50KB</a> and <a href="/compress-to-200kb">Compress to 200KB</a>.</li></ul>
+            </div>
+          </section>
+
           <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }} aria-labelledby="faq-heading">
             <div className="max-w-3xl mx-auto">
               <h2 id="faq-heading" className="t-h2 mb-8 text-center">FAQ</h2>

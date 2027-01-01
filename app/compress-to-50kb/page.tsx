@@ -1,4 +1,4 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import { SITE_URL } from "@/lib/constants";
 
 export const metadata: Metadata = {
@@ -132,6 +132,15 @@ export default function CompressTo50KBPage() {
               </ol>
             </div>
           </section>
+          {/* Unique guide 2026-12-30 */}
+          <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }}>
+            <div className="max-w-3xl mx-auto">
+              <h2 className="t-h2 mb-6">50KB photo: why forms still reject a correct-size file</h2>
+              <p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>A 50KB ceiling is the classic SSC, IBPS and SBI photo limit, but size is only one of three checks. Portals also verify pixel dimensions and format, so a 48KB PNG with the wrong dimensions fails just as surely as a 200KB JPG. Prepare dimensions first (commonly 3.5 x 4.5 cm for the photo), then compress to land inside the 20-50KB band rather than far below it — a 6KB photo looks washed out and can be flagged as unclear.</p><p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>Signatures behave differently: black ink on white paper compresses easily, so the risk is not size but grey, lined or shadowed backgrounds. Sign on plain white paper in daylight, crop tightly, and the file usually lands well under 20KB without any quality loss.</p>
+              <ul style={{ color: "var(--color-muted)", lineHeight: "1.8", paddingLeft: "20px", listStyle: "disc" }}><li>Check the band, not just the ceiling: many portals reject files below a minimum KB too.</li><li>Use JPG for photo and signature unless the notification explicitly allows PNG.</li><li>Keep face covering most of the frame; tiny faces at 50KB lose detail fastest.</li><li>Related: <a href="/compress-to-100kb">Compress to 100KB</a> and <a href="/compress-for-ssc-upsc">SSC/UPSC guide</a>.</li></ul>
+            </div>
+          </section>
+
           {/* FAQ */}
           <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }} aria-labelledby="faq-heading">
             <div className="max-w-3xl mx-auto">

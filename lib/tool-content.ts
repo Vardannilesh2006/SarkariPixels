@@ -22,7 +22,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     metaTitle: "Resize Image to Passport Size Photo Online Free | ImResizer — Free Online Tool | SarkariPixels",
     metaDesc: "Use our free online resize image to passport size photo online free | imresizer tool. 100% client-side, zero file upload needed. Fast, high quality, and perfect for exam application forms.",
     h1: "Resize Image to Passport Size Photo Online Free | ImResizer Online Free",
-    description: `Resize Image to Passport Size Photo Online Free | ImResizer tool allows you to process and optimize photos directly in your browser. All computations run 100% locally via HTML5 Canvas and Web APIs. Your confidential images never leave your computer or phone.`,
+    description: `Passport-size photo means a specific print size (commonly 3.5 x 4.5 cm in India), not just a small file. This tool crops and resizes your image to passport dimensions so the face fills the frame correctly; afterwards compress into your portal's KB band, because correct centimetres with an oversized file still gets rejected.`,
     howTo: [
       "Select your image file by clicking Upload or drag & drop",
       "Configure your desired dimensions or compression options",
@@ -30,9 +30,8 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       "Download your ready-to-use image instantly"
     ],
     faqs: [
-      { q: "Is this Resize Image to Passport Size Photo Online Free | ImResizer tool completely free?", a: "Yes, it is 100% free with unlimited usage and zero registration required." },
-      { q: "Are my files uploaded to your servers?", a: "No. All processing happens 100% locally in your web browser memory sandbox." },
-      { q: "Can I use this on mobile devices?", a: "Yes, this tool works seamlessly on Android, iOS, Windows, and Mac browsers." }
+      { q: "What is passport size in pixels?", a: "At 300 DPI, 3.5 x 4.5 cm is about 413 x 531 pixels. Some portals ask for exact pixels instead of centimetres — match the notification." },
+      { q: "Photo passport size hai, phir bhi upload fail kyun?", a: "Usually file size or format: check the KB band and use JPG unless PNG is explicitly allowed." }
     ],
     relatedTools: ["smart-resizer", "reduce-kb", "passport-maker"],
   },
@@ -41,7 +40,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     metaTitle: "Reduce Image Size in KB — Image Size Reducer | ImResizer — Free Online Tool | SarkariPixels",
     metaDesc: "Use our free online reduce image size in kb — image size reducer | imresizer tool. 100% client-side, zero file upload needed. Fast, high quality, and perfect for exam application forms.",
     h1: "Reduce Image Size in KB — Image Size Reducer | ImResizer Online Free",
-    description: `Reduce Image Size in KB — Image Size Reducer | ImResizer tool allows you to process and optimize photos directly in your browser. All computations run 100% locally via HTML5 Canvas and Web APIs. Your confidential images never leave your computer or phone.`,
+    description: `Reducing KB size is about file weight, not dimensions. A large-dimension photo can be under 50KB and a small-dimension PNG can exceed it. This tool targets the KB band your form demands while keeping the image dimensions you set, so check both numbers before uploading.`,
     howTo: [
       "Select your image file by clicking Upload or drag & drop",
       "Configure your desired dimensions or compression options",
@@ -49,9 +48,8 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       "Download your ready-to-use image instantly"
     ],
     faqs: [
-      { q: "Is this Reduce Image Size in KB — Image Size Reducer | ImResizer tool completely free?", a: "Yes, it is 100% free with unlimited usage and zero registration required." },
-      { q: "Are my files uploaded to your servers?", a: "No. All processing happens 100% locally in your web browser memory sandbox." },
-      { q: "Can I use this on mobile devices?", a: "Yes, this tool works seamlessly on Android, iOS, Windows, and Mac browsers." }
+      { q: "KB kam karne se photo blur hogi?", a: "Mild compression stays clear. Blur appears when a big colour photo is forced far below its natural size — crop and set dimensions first." },
+      { q: "Minimum KB se kam file chalegi?", a: "Many portals reject files below a minimum size too. Aim inside the stated band, not as small as possible." }
     ],
     relatedTools: ["smart-resizer", "reduce-kb", "passport-maker"],
   },
@@ -60,7 +58,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     metaTitle: "imresizer.com - All Your Image Tools in One Place — Free Online Tool | SarkariPixels",
     metaDesc: "Use our free online imresizer.com - all your image tools in one place tool. 100% client-side, zero file upload needed. Fast, high quality, and perfect for exam application forms.",
     h1: "imresizer.com - All Your Image Tools in One Place Online Free",
-    description: `imresizer.com - All Your Image Tools in One Place tool allows you to process and optimize photos directly in your browser. All computations run 100% locally via HTML5 Canvas and Web APIs. Your confidential images never leave your computer or phone.`,
+    description: `All SarkariPixels image tools in one place: resize, compress to exact KB, passport photo making, signature sizing and exam-specific presets. Start from your goal — if a form rejected your upload, note whether it complained about dimensions, KB size or format, then pick the matching tool instead of trying each one.`,
     howTo: [
       "Select your image file by clicking Upload or drag & drop",
       "Configure your desired dimensions or compression options",
@@ -68,9 +66,8 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       "Download your ready-to-use image instantly"
     ],
     faqs: [
-      { q: "Is this imresizer.com - All Your Image Tools in One Place tool completely free?", a: "Yes, it is 100% free with unlimited usage and zero registration required." },
-      { q: "Are my files uploaded to your servers?", a: "No. All processing happens 100% locally in your web browser memory sandbox." },
-      { q: "Can I use this on mobile devices?", a: "Yes, this tool works seamlessly on Android, iOS, Windows, and Mac browsers." }
+      { q: "Kaun sa tool pehle use karu?", a: "Dimensions galat hain to resizer, KB zyada hai to compressor, dono hain to pehle resize phir compress." },
+      { q: "Kya photo server par upload hoti hai?", a: "Processing browser me hoti hai; phir bhi hamesha official portal par hi final upload karein." }
     ],
     relatedTools: ["smart-resizer", "reduce-kb", "passport-maker"],
   },
@@ -982,7 +979,7 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
     metaTitle: "Compress Image Online Free — Free Online Tool | SarkariPixels",
     metaDesc: "Use our free online compress image online free tool. 100% client-side, zero file upload needed. Fast, high quality, and perfect for exam application forms.",
     h1: "Compress Image Online Free Online Free",
-    description: `Compress Image Online Free tool allows you to process and optimize photos directly in your browser. All computations run 100% locally via HTML5 Canvas and Web APIs. Your confidential images never leave your computer or phone.`,
+    description: `General image compression for when no exact KB target is given — email attachments, website uploads, or forms with a simple maximum size. If your exam portal states an exact band like 20-50KB, the dedicated compress-to-size tools land inside it more reliably than a general quality slider.`,
     howTo: [
       "Select your image file by clicking Upload or drag & drop",
       "Configure your desired dimensions or compression options",
@@ -990,9 +987,8 @@ export const TOOL_CONTENT: Record<string, ToolContent> = {
       "Download your ready-to-use image instantly"
     ],
     faqs: [
-      { q: "Is this Compress Image Online Free tool completely free?", a: "Yes, it is 100% free with unlimited usage and zero registration required." },
-      { q: "Are my files uploaded to your servers?", a: "No. All processing happens 100% locally in your web browser memory sandbox." },
-      { q: "Can I use this on mobile devices?", a: "Yes, this tool works seamlessly on Android, iOS, Windows, and Mac browsers." }
+      { q: "General compress aur exact-KB compress me fark?", a: "General compression reduces size by quality; exact-KB tools iterate until the file fits a stated limit." },
+      { q: "PNG compress karu ya JPG banau?", a: "Photos ke liye JPG bahut chhota padta hai. PNG tab rakhein jab portal specifically PNG mange." }
     ],
     relatedTools: ["smart-resizer", "reduce-kb", "passport-maker"],
   },

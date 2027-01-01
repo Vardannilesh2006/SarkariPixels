@@ -82,6 +82,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/compress-to-200kb`, lastModified: siteLastUpdated, changeFrequency: "monthly", priority: 0.85 },
     { url: `${SITE_URL}/compress-to-500kb`, lastModified: siteLastUpdated, changeFrequency: "monthly", priority: 0.80 },
     { url: `${SITE_URL}/compress-for-ssc-upsc`, lastModified: siteLastUpdated, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${SITE_URL}/tools/exam-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/assam-police-constable-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/bihar-police-constable-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/ssc-gd-constable-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/up-police-constable-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/rrb-ntpc-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/ibps-po-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/ibps-clerk-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/sbi-clerk-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/sbi-po-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/neet-ug-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${SITE_URL}/tools/upsc-cse-photo-resizer/`, lastModified: siteLastUpdated, changeFrequency: "weekly", priority: 0.9 },
   ] as MetadataRoute.Sitemap;
 
   // Guide pages

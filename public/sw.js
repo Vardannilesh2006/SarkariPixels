@@ -1,7 +1,7 @@
 // Service Worker for SarkariPixels Offline Capability
 // Caches core static assets so HTML5 Canvas photo resizer works offline on patchy 3G/4G/5G networks.
 
-const CACHE_NAME = "sarkaripixels-v2";
+const CACHE_NAME = "sarkaripixels-v3";
 const ASSETS_TO_CACHE = [
   "/",
   "/manifest.json",
@@ -62,4 +62,18 @@ self.addEventListener("fetch", (event) => {
       });
     })
   );
+});
+
+self.addEventListener("push", (event) => {
+  let data = {};
+  try { data = event.data ? event.data.json() : {}; } catch (e) { data = { title: "SarkariPixels", body: event.data ? event.data.text() : "" }; }
+  event.waitUntil(self.registration.showNotification(data.title || "SarkariPixels Job Alert", {
+    body: data.body || "Nayi sarkari job / result update dekho",
+    icon: "/favicon.svg",
+    data: { url: data.url || "/jobs" }
+  }));
+});
+self.addEventListener("notificationclick", (event) => {
+  event.notification.close();
+  event.waitUntil(clients.openWindow((event.notification.data && event.notification.data.url) || "/jobs"));
 });

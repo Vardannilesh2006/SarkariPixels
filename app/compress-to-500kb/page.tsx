@@ -155,6 +155,15 @@ export default function CompressTo500KBPage() {
               </div>
             </div>
           </section>
+          {/* Unique guide 2026-12-30 */}
+          <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)" }}>
+            <div className="max-w-3xl mx-auto">
+              <h2 className="t-h2 mb-6">500KB: marksheets and admission documents without blur</h2>
+              <p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>College admissions, scholarships and many job portals cap a marksheet or degree PDF/image at 500KB. That is generous for a few pages, so the goal shifts from shrinking hard to staying just under the limit with seals, signatures and small print intact.</p><p style={{ color: "var(--color-muted)", lineHeight: "1.8", marginBottom: "12px" }}>If a multi-semester marksheet still crosses 500KB, split by semester only if the portal accepts multiple files; otherwise grayscale scanning and margin cropping recover the most space with the least damage.</p>
+              <ul style={{ color: "var(--color-muted)", lineHeight: "1.8", paddingLeft: "20px", listStyle: "disc" }}><li>Keep the original scan untouched for portals that allow larger files later.</li><li>Colour only where a photo or coloured seal must be visible.</li><li>Verify the final file opens and every page is present before submitting.</li><li>Related: <a href="/compress-to-200kb">Compress to 200KB</a> for stricter exam limits.</li></ul>
+            </div>
+          </section>
+
 
           {/* Detailed FAQs Section */}
           <section className="py-12 px-4 sm:px-6 border-t" style={{ borderColor: "var(--color-border)", backgroundColor: "var(--color-surface)" }}>
